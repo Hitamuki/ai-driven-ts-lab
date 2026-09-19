@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## プロジェクト概要
 
-AI駆動開発によるブックマーク管理アプリケーション。フルスタックTypeScriptとモノレポ構成で、フロントエンド・バックエンド・インフラを統合管理。
+AI駆動開発によるフルスタックTypeScript学習用リポジトリ。モノレポ構成で、フロントエンド・バックエンド・インフラを統合管理。
 
 ### 基本スタック
 

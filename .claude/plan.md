@@ -395,7 +395,7 @@ flyctl deploy --config fly.toml --dockerfile src/apps/web-api/core/Dockerfile.fl
 
 1. https://vercel.com でサインアップ
 2. `Add New` → `Project`
-3. GitHubリポジトリ連携: `bookmark-manager-app`
+3. GitHubリポジトリ連携: `ai-driven-ts-lab`
 4. 設定:
    - Framework: Next.js
    - Root Directory: `src/apps/frontend/web`

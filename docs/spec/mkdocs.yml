@@ -1,8 +1,8 @@
 # Project information
-site_name: ブックマークアプリ設計書
-repo_url: https://github.com/Hitamuki/bookmark-manager-app
-repo_name: bookmark-manager-app
-site_description: ブックマークアプリの設計書
+site_name: CRUDアプリ設計書
+repo_url: https://github.com/Hitamuki/ai-driven-ts-lab
+repo_name: ai-driven-ts-lab
+site_description: CRUDアプリの設計書
 site_author: Hitamuki
 
 # Contents Navigation
@@ -126,8 +126,8 @@ extra:
       generator: false # ジェネレータの表記を非表示
       social:
             - icon: fontawesome/brands/github
-              link: https://github.com/Hitamuki/bookmark-manager-app
-              name: bookmark-manager-app
+              link: https://github.com/Hitamuki/ai-driven-ts-lab
+              name: ai-driven-ts-lab
       alternate: # 言語切り替え
             - name: Japanese
               link: /

@@ -60,9 +60,9 @@ Preview環境は、商用利用前の評価・テスト用環境として、完�
 
 | サービス       | URL                                             | 用途            |
 | -------------- | ----------------------------------------------- | --------------- |
-| **Web**        | https://bookmark-manager-preview.vercel.app     | フロントエンド  |
-| **API**        | https://bookmark-api-preview.fly.dev            | バックエンドAPI |
-| **API Health** | https://bookmark-api-preview.fly.dev/api/health | ヘルスチェック  |
+| **Web**        | `https://bookmark-manager-preview.vercel.app`     | フロントエンド  |
+| **API**        | `https://bookmark-api-preview.fly.dev`            | バックエンドAPI |
+| **API Health** | `https://bookmark-api-preview.fly.dev/api/health` | ヘルスチェック  |
 
 ### リソース制限
 
@@ -175,7 +175,7 @@ brew install flyctl
 flyctl auth login
 
 # プロジェクトルートから実行
-cd /path/to/bookmark-manager-app
+cd /path/to/ai-driven-ts-lab
 
 # デプロイ
 flyctl deploy --config fly.toml --dockerfile src/apps/web-api/core/Dockerfile.fly
